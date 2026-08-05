@@ -552,7 +552,53 @@ export default function RentVsBuyCalculator() {
             No contempla cambios de residencia, deducciones fiscales ni escenarios de refinanciación.
           </p>
         </section>
-      </div>
+      </div><section
+  style={{
+    maxWidth: "980px",
+    margin: "60px auto 0",
+    background: "#FBFAF7",
+    padding: "40px",
+    borderRadius: "12px",
+    border: "1px solid #DAD5C8",
+    lineHeight: "1.8",
+  }}
+>
+  <h2>¿Es mejor alquilar o comprar una vivienda?</h2>
+
+  <p>
+    La respuesta depende de muchos factores: el precio de la vivienda, el
+    alquiler mensual, el tipo de interés de la hipoteca, el dinero que tengas
+    ahorrado para la entrada y el tiempo que pienses vivir en esa casa.
+  </p>
+
+  <p>
+    Esta calculadora compara ambos escenarios y estima cómo evolucionaría tu
+    patrimonio con el paso de los años para ayudarte a tomar una decisión basada
+    en números y no solo en intuiciones.
+  </p>
+
+  <h2>¿Cómo funciona esta calculadora?</h2>
+
+  <p>
+    El cálculo tiene en cuenta la cuota hipotecaria, la revalorización esperada
+    de la vivienda, los gastos de compra, los costes de ser propietario, la
+    evolución del alquiler y la rentabilidad que podrías obtener invirtiendo el
+    dinero que no destinas a comprar una vivienda.
+  </p>
+
+  <h2>¿Cuándo suele compensar comprar?</h2>
+
+  <p>
+    En general, comprar suele ser más interesante cuando vas a permanecer muchos
+    años en la misma vivienda, dispones de una entrada suficiente y el coste de
+    la hipoteca no supera ampliamente el coste del alquiler equivalente.
+  </p>
+
+  <p>
+    Si tu situación puede cambiar en pocos años o prefieres mantener una mayor
+    flexibilidad financiera, alquilar puede ser una alternativa más eficiente.
+  </p>
+</section>
     </div>
   );
 }
